@@ -1,0 +1,11 @@
+anthropic
+python-dotenv
+pydantic>=2
+pyyaml
+jinja2
+tenacity
+mdanalysis
+numpy
+matplotlib
+langgraph
+pytest

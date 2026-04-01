@@ -1,0 +1,36 @@
+* {{ stage }} stage for {{ system_name }}
+
+bomlev -2
+
+{% for top in topology_files -%}
+open read card unit 10 name {{ top }}
+read rtf card unit 10 append
+close unit 10
+{% endfor %}
+
+{% for prm in parameter_files -%}
+open read card unit 20 name {{ prm }}
+read para card unit 20 append
+close unit 20
+{% endfor %}
+
+open read unit 30 card name {{ psf_file }}
+read psf card unit 30
+close unit 30
+
+open read unit 31 card name {{ pdb_file }}
+read coor pdb unit 31
+close unit 31
+
+! Example settings
+set nsteps {{ nsteps }}
+set timestep {{ timestep_ps }}
+
+! Production placeholder\nmini sd nstep 100 nprint 10
+
+open write card unit 40 name {{ system_name }}_{{ stage }}.crd
+write coor card unit 40
+close unit 40
+
+stop
+
