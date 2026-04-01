@@ -1,14 +1,65 @@
-.venv/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment/config
 .env
+.env.*
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
 logs/
+*.log
+*.err
+
+# Runtime / databases
 *.db
 *.sqlite
-*.out
-*.err
+pipeline_state.db
+
+# Generated workflow data
+data/checkpoints/
+data/outputs/
+data/reports/
+
+# SLURM
+slurm-*.out
+
+# Generated MD files
 *.dcd
+*.xtc
+*.trr
+*.nc
 *.res
 *.rst
+*.rst7
 *.restart
+*.crd
+*.cor
+*.vel
+*.xsc
+
+# Test / coverage
 .pytest_cache/
+.coverage
+htmlcov/
