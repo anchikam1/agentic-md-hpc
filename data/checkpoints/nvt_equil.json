@@ -1,0 +1,52 @@
+{
+  "approved_actions": [],
+  "autonomy_level": "auto_pipeline",
+  "autonomy_policy": {
+    "level": "auto_pipeline"
+  },
+  "awaiting_user_approval": false,
+  "input_file": "/home/amanukya/aiagents/data/outputs/nvt_equil/nvt_equil.inp",
+  "job_state": "COMPLETED",
+  "messages": [
+    "Advancing from minimize to heating.",
+    "Advancing from heating to nvt_equil."
+  ],
+  "output_file": "/home/amanukya/aiagents/data/outputs/nvt_equil/nvt_equil.out",
+  "parser_summary": {
+    "_qc_summary": {
+      "errors": [],
+      "grms_ok": null,
+      "grms_value": null,
+      "has_energy_data": false,
+      "has_errors": false,
+      "qc_status": "warn",
+      "recommended_action": "review_parser_output",
+      "stage": "nvt_equil",
+      "terminated_normally": true,
+      "warnings": [
+        "No energy data was detected in parser output."
+      ]
+    },
+    "_stage_summary": "Stage: nvt_equil\nQC status: warn\nTerminated normally: yes\nEnergy available: no\nFinal energy: n/a\nGRMS: n/a\nGRMS acceptable: n/a\nConvergence assessed: no\nRecommended action: review_parser_output\nWarnings:\n- No energy data was detected in parser output.",
+    "energies": [],
+    "errors": [],
+    "exists": true,
+    "grms_values": [
+      0.5,
+      0.05,
+      0.01
+    ],
+    "last_energy": null,
+    "last_grms": 0.01,
+    "terminated_normally": true
+  },
+  "pending_action": "",
+  "retry_count": 0,
+  "run_dir": "/home/amanukya/aiagents/data/outputs/nvt_equil",
+  "slurm_job_id": "MOCK12345",
+  "slurm_script": "/home/amanukya/aiagents/data/outputs/nvt_equil/nvt_equil.sbatch",
+  "stage": "nvt_equil",
+  "updated_at": "2026-05-14T15:36:45.694379+00:00",
+  "workflow_name": "minimize",
+  "workflow_status": "COMPLETED"
+}

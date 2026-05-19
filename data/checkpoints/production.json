@@ -1,0 +1,97 @@
+{
+  "approved_actions": [],
+  "autonomy_level": "auto_pipeline",
+  "autonomy_policy": {
+    "level": "auto_pipeline"
+  },
+  "awaiting_user_approval": false,
+  "input_file": "/home/amanukya/aiagents/data/outputs/production/production.inp",
+  "job_state": "COMPLETED",
+  "messages": [
+    "Advancing from minimize to heating.",
+    "Advancing from heating to nvt_equil.",
+    "Advancing from nvt_equil to npt_equil.",
+    "Advancing from npt_equil to production.",
+    "LLM disabled or ANTHROPIC_API_KEY missing.",
+    "Run bundle exported to: /home/amanukya/aiagents/data/reports/minimize_production_bundle.json"
+  ],
+  "output_file": "/home/amanukya/aiagents/data/outputs/production/production.out",
+  "parser_summary": {
+    "_bundle_export_path": "/home/amanukya/aiagents/data/reports/minimize_production_bundle.json",
+    "_final_report_data": {
+      "convergence": {
+        "converged": true,
+        "energy_ok": true,
+        "energy_std": null,
+        "grms_ok": true
+      },
+      "parser_summary": {
+        "energies": [],
+        "errors": [],
+        "exists": true,
+        "grms_values": [
+          0.5,
+          0.05,
+          0.01
+        ],
+        "last_energy": null,
+        "last_grms": 0.01,
+        "terminated_normally": true
+      },
+      "qc_summary": {
+        "errors": [],
+        "grms_ok": null,
+        "grms_value": null,
+        "has_energy_data": false,
+        "has_errors": false,
+        "qc_status": "warn",
+        "recommended_action": "review_parser_output",
+        "stage": "production",
+        "terminated_normally": true,
+        "warnings": [
+          "No energy data was detected in parser output."
+        ]
+      },
+      "recommended_action": "review_parser_output",
+      "stage": "production",
+      "stage_summary": "Stage: production\nQC status: warn\nTerminated normally: yes\nEnergy available: no\nFinal energy: n/a\nGRMS: n/a\nGRMS acceptable: n/a\nConvergence assessed: yes\nEnergy std acceptable: n/a\nGRMS convergence acceptable: yes\nRecommended action: review_parser_output\nWarnings:\n- No energy data was detected in parser output.",
+      "workflow_name": "minimize"
+    },
+    "_final_report_text": "LLM disabled or ANTHROPIC_API_KEY missing.",
+    "_qc_summary": {
+      "errors": [],
+      "grms_ok": null,
+      "grms_value": null,
+      "has_energy_data": false,
+      "has_errors": false,
+      "qc_status": "warn",
+      "recommended_action": "review_parser_output",
+      "stage": "production",
+      "terminated_normally": true,
+      "warnings": [
+        "No energy data was detected in parser output."
+      ]
+    },
+    "_stage_summary": "Stage: production\nQC status: warn\nTerminated normally: yes\nEnergy available: no\nFinal energy: n/a\nGRMS: n/a\nGRMS acceptable: n/a\nConvergence assessed: yes\nEnergy std acceptable: n/a\nGRMS convergence acceptable: yes\nRecommended action: review_parser_output\nWarnings:\n- No energy data was detected in parser output.",
+    "energies": [],
+    "errors": [],
+    "exists": true,
+    "grms_values": [
+      0.5,
+      0.05,
+      0.01
+    ],
+    "last_energy": null,
+    "last_grms": 0.01,
+    "terminated_normally": true
+  },
+  "pending_action": "",
+  "retry_count": 0,
+  "run_dir": "/home/amanukya/aiagents/data/outputs/production",
+  "slurm_job_id": "MOCK12345",
+  "slurm_script": "/home/amanukya/aiagents/data/outputs/production/production.sbatch",
+  "stage": "production",
+  "updated_at": "2026-05-14T15:36:46.232817+00:00",
+  "workflow_name": "minimize",
+  "workflow_status": "SUCCEEDED"
+}

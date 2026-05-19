@@ -1,0 +1,102 @@
+project_name: example_md_project
+base_dir: "/path/to/agentic-md-hpc"
+
+paths:
+  input_dir: "/path/to/agentic-md-hpc/data/inputs"
+  output_dir: "data/outputs"
+  checkpoint_dir: "data/checkpoints"
+  analysis_dir: "data/analysis"
+  report_dir: "data/reports"
+  log_dir: "logs"
+  state_db: "pipeline_state.db"
+  templates_dir: "/path/to/agentic-md-hpc/templates"
+
+inputs:
+  psf_file: "/path/to/agentic-md-hpc/data/inputs/system.psf"
+  pdb_file: "/path/to/agentic-md-hpc/data/inputs/system.pdb"
+  topology_files:
+    - "/path/to/agentic-md-hpc/data/inputs/topology.rtf"
+  parameter_files:
+    - "/path/to/agentic-md-hpc/data/inputs/parameters.prm"
+
+hpc:
+  account: "your_account"
+  partition: "main"
+  gpu_partition: "gpu"
+  use_gpu: false
+  nodes: 1
+  ntasks: 1
+  cpus_per_task: 8
+  mem: 32G
+  time_limit: "48:00:00"
+  charmm_module: "your_charmm_module"
+  cuda_module: ""
+  charmm_binary: "your_charmm_binary"
+  email: "your_email@example.com"
+
+md:
+  system_name: example_system
+  temperature_k: 300.0
+  timestep_ps: 0.002
+  minimization_steps: 5000
+  heating_steps: 25000
+  nvt_steps: 100000
+  npt_steps: 100000
+  production_steps: 250000
+  restart_write_freq: 5000
+  coord_save_freq: 1000
+  vel_save_freq: 5000
+  ensemble: explicit
+  stages:
+    - minimize
+    - heating
+    - nvt_equil
+    - npt_equil
+    - production
+
+llm:
+  enabled: false
+  max_tokens: 1200
+  retry_attempts: 4
+  retry_initial_seconds: 2
+  allow_human_review: true
+
+autonomy:
+  level: "manual"
+
+  user_controls:
+    scientific_intent: true
+    workflow_selection: true
+    engine_selection: true
+    key_parameters: true
+    input_files: true
+    autonomy_level: true
+
+  system_controls:
+    validate_inputs: true
+    render_templates: true
+    prepare_job_script: true
+    submit_jobs: false
+    monitor_jobs: false
+    parse_outputs: false
+    checkpoint_state: true
+    resume_from_checkpoint: false
+    route_next_stage: false
+
+  approvals:
+    require_confirmation_for_submit: true
+    require_confirmation_for_stage_advance: true
+    require_confirmation_for_parameter_changes: true
+    require_confirmation_for_retry_after_failure: true
+
+  limits:
+    max_auto_stage_advances: 0
+    max_unattended_retries: 0
+
+thresholds:
+  energy_std_window: 20
+  energy_std_max: 5.0
+  grms_max: 0.1
+  max_stage_retries: 2
+  circuit_breaker_failures: 4
+

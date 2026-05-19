@@ -1,0 +1,62 @@
+{
+  "convergence": {
+    "energy_std_ok": true,
+    "grms_ok": true
+  },
+  "final_report_data": {
+    "convergence": {
+      "energy_std_ok": true,
+      "grms_ok": true
+    },
+    "parser_summary": {
+      "errors": [],
+      "final_energy": -1234.5,
+      "terminated_normally": true
+    },
+    "qc_summary": {
+      "errors": [],
+      "grms_ok": null,
+      "grms_value": null,
+      "has_energy_data": true,
+      "has_errors": false,
+      "qc_status": "pass",
+      "recommended_action": "proceed",
+      "stage": "production",
+      "terminated_normally": true,
+      "warnings": []
+    },
+    "recommended_action": "proceed",
+    "stage": "production",
+    "stage_summary": "Stage: production\nQC status: pass\nTerminated normally: yes\nEnergy available: yes\nFinal energy: -1234.5000\nGRMS: n/a\nGRMS acceptable: n/a\nConvergence assessed: yes\nEnergy std acceptable: yes\nGRMS convergence acceptable: yes\nRecommended action: proceed",
+    "workflow_name": "production"
+  },
+  "final_report_text": "Final report text",
+  "metadata": {
+    "input_file": "",
+    "output_file": "",
+    "run_dir": "",
+    "slurm_job_id": null
+  },
+  "parser_summary": {
+    "errors": [],
+    "final_energy": -1234.5,
+    "terminated_normally": true
+  },
+  "qc_summary": {
+    "errors": [],
+    "grms_ok": null,
+    "grms_value": null,
+    "has_energy_data": true,
+    "has_errors": false,
+    "qc_status": "pass",
+    "recommended_action": "proceed",
+    "stage": "production",
+    "terminated_normally": true,
+    "warnings": []
+  },
+  "stage": "production",
+  "stage_summary": "Stage: production\nQC status: pass\nTerminated normally: yes\nEnergy available: yes\nFinal energy: -1234.5000\nGRMS: n/a\nGRMS acceptable: n/a\nConvergence assessed: yes\nEnergy std acceptable: yes\nGRMS convergence acceptable: yes\nRecommended action: proceed",
+  "trajectory_qc": {},
+  "trajectory_summary": "",
+  "workflow_name": "production"
+}
